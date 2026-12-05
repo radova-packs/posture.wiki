@@ -6,6 +6,7 @@
 4. if application compiling from source. use git submodule. Register git submodule at directory `builder/maker`
 5. Fill README.md with package information, code of conduct, package dependencies, contribution and Package image overview.
 6. Fill repo metadata at right bar sidebar of code tabs.
+7. Change `assets/image/readme.webp` with application priview image.
 
 ## Warning
 1. never edit manualy `.github`.
